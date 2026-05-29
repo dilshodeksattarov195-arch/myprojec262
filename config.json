@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "invoicecarse",
+        "uuid": 1136556,
+        "checksum": "mmg2it"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
